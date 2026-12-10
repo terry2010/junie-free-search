@@ -6,7 +6,7 @@ In plain words: this plugin brings free web search to JetBrains Junie CLI using 
 
 ## Install
 
-- Junie consumes the Claude plugin format: install the claude-free-search plugin repo through Junie's extension system, or configure the MCP server directly in junie's mcp.json with `npx -y free-mcp-search`
+- Install via Junie's extension system: add https://github.com/terry2010/junie-free-search as an extension marketplace (canonical extensions/free-search layout), or configure the MCP server directly in junie's mcp.json with `npx -y free-mcp-search`
 - Warning: configuring both channels double-registers the server — pick one
 
 ## Use
