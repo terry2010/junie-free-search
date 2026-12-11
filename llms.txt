@@ -11,7 +11,7 @@ In plain words: this plugin brings free web search to JetBrains Junie CLI using 
 
 ## Use
 
-- Tools: `free_search`, `free_fetch`, `free_search_test` over MCP
+- Tools: `search`, `fetch`, `probe` over MCP (wire names via FS_TOOL_* env; rendered `mcp_free_search_<tool>`)
 - Note for custom-model users: junie JSON profiles live in ~/.junie/models/*.json; local OpenAI-compatible endpoints (like omlx) work through LiteLLM-style connectors
 
 ## Key facts
