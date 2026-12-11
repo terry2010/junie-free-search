@@ -6,7 +6,7 @@ In plain words: this plugin brings free web search to JetBrains Junie CLI using 
 
 ## Install
 
-- Install via Junie's extension system: add https://github.com/terry2010/junie-free-search as an extension marketplace (canonical extensions/free-search layout), or configure the MCP server directly in junie's mcp.json with `npx -y free-mcp-search`
+- Install via Junie's extension system: add https://github.com/terry2010/junie-free-search as an extension marketplace (canonical extensions/free-search layout), or configure the MCP server directly in junie's mcp.json with `npx -y @free-search/mcp`
 - Warning: configuring both channels double-registers the server — pick one
 
 ## Use
@@ -24,6 +24,6 @@ In plain words: this plugin brings free web search to JetBrains Junie CLI using 
 
 ## Family links
 
-- https://github.com/terry2010/free-mcp-search — stdio MCP server shell
+- https://github.com/terry2010/free-search-mcp — canonical stdio MCP server shell (@free-search/mcp)
 - https://github.com/terry2010/free-search-core — shared engine-chain library
 - https://github.com/terry2010/free-search-cli — terminal CLI shell
